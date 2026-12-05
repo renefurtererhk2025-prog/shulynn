@@ -1,0 +1,21 @@
+# SHULYNN
+
+> SHULYNN is an online boutique dedicated to considered women's footwear — quiet luxury, architectural lines and leathers chosen to last. The collection spans heels, flats, sandals and boots with bilingual English and Traditional Chinese guidance. Based in Hong Kong, SHULYNN serves Hong Kong and Singapore with complimentary express shipping and worldwide delivery on request. Replace the placeholder domain YOUR-SHULYNN-URL below with the live store address before publishing.
+
+> SHULYNN 是一家專注女裝鞋履設計的線上精品店，秉持靜奢美學，以建築感線條與經久耐用的皮革，帶來高跟鞋、平底鞋、涼鞋與靴款，並提供英文與繁體中文雙語資訊。品牌植根香港，為香港及新加坡客人提供免費速遞，亦支援全球直送。正式發布前，請將下方占位網址 YOUR-SHULYNN-URL 取代為實際商店網址。
+
+## Collections — English
+
+- [Women's Heels](https://YOUR-SHULYNN-URL/shop/heels): Architectural stiletto and block heels in supple leathers, with listed heel height in millimetres and EU sizes 35–40.
+- [Women's Flats](https://YOUR-SHULYNN-URL/shop/flats): Minimalist ballet flats and loafers with soft leather uppers and cushioned sheepskin linings.
+- [Women's Sandals](https://YOUR-SHULYNN-URL/shop/sandals): Strappy and slide sandals in neutral tones, designed for warm-weather wear in Hong Kong and Singapore.
+- [Women's Boots](https://YOUR-SHULYNN-URL/shop/boots): Tailored ankle and knee-high boots in structured leathers with clean, unembellished silhouettes.
+- [Size Guide](https://YOUR-SHULYNN-URL/size-guide): International EU size to foot-length chart in centimetres, with wide-foot sizing advice and bilingual measurements.
+
+## 系列 — 繁體中文
+
+- [女士高跟鞋 Women's Heels](https://YOUR-SHULYNN-URL/shop/heels)：建築感細跟與粗跟鞋，採用柔韌皮革，標明毫米跟高，提供 EU 35–40 尺碼。
+- [女士平底鞋 Women's Flats](https://YOUR-SHULYNN-URL/shop/flats)：簡約芭蕾平底鞋與樂福鞋，柔軟皮革鞋面搭配減壓羊皮內裡。
+- [女士涼鞋 Women's Sandals](https://YOUR-SHULYNN-URL/shop/sandals)：中性色調綁帶與拖鞋式涼鞋，適合香港與新加坡的暖熱天氣。
+- [女士靴子 Women's Boots](https://YOUR-SHULYNN-URL/shop/boots)：結構感皮革踝靴與長靴，線條俐落、不作綴飾。
+- [國際尺碼指南 Size Guide](https://YOUR-SHULYNN-URL/size-guide)：EU 歐碼對應腳長公分表，附中英雙語測量方式與寬腳選碼建議。

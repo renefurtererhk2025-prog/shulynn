@@ -1,0 +1,20 @@
+# SHULYNN robots.txt
+# Full access for search and AI crawlers; replace the placeholder domain
+# YOUR-SHULYNN-URL with the live store address before publishing.
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://YOUR-SHULYNN-URL/sitemap.xml
